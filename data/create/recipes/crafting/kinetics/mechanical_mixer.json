@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S",
+    "C",
+    "I"
+  ],
+  "key": {
+    "S": {
+      "item": "create:cogwheel"
+    },
+    "C": {
+      "item": "dmzloot:rebar_bundle"
+    },
+    "I": {
+      "item": "create:whisk"
+    }
+  },
+  "result": {
+    "item": "create:mechanical_mixer"
+  }
+}

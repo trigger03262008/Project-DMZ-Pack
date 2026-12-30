@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "IAI",
+    "III"
+  ],
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "I": {
+      "item": "dmzloot:scrap_iron"
+    }
+  },
+  "result": {
+    "item": "create:whisk"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "dmzloot:supply_injection",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/village/village_taiga_house"
+    }
+  ],
+  "chance": 1.0,
+  "min_rolls": 2,
+  "max_rolls": 3,
+  "entries": [
+    {
+      "item": "dmzloot:scrap_iron",
+      "weight": 3,
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "dmzloot:scrap_copper",
+      "weight": 2,
+      "min": 2,
+      "max": 5
+    }
+  ]
+}

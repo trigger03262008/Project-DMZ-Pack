@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "tfmg:cast_iron_ingot"
+    },
+    "title": {
+      "text": "鋳鉄の製造"
+    },
+    "description": {
+      "text": "tfmg:cast_iron_ingot を入手する"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tfmg:cast_iron_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "dmzsteel:mixer"
+}

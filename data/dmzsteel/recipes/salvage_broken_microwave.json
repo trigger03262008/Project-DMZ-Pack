@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "dmzloot:broken_microwave"
+    }
+  ],
+  "result": {
+    "item": "dmzloot:bolt",
+    "count": 9
+  }
+}

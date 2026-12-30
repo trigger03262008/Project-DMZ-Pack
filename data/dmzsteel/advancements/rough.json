@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "dmzloot:scrap_iron"
+    },
+    "title": {
+      "text": "廃材から始める"
+    },
+    "description": {
+      "text": "dmzloot:scrap_iron を入手する"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/block/stone.png"
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dmzloot:scrap_iron"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

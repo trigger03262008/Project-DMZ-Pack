@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PSP",
+    "PWP",
+    "PSP"
+  ],
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "S": {
+      "item": "tfmg:steel_ingot"
+    },
+    "W": {
+      "item": "create:water_wheel"
+    }
+  },
+  "result": {
+    "item": "create:large_water_wheel"
+  }
+}

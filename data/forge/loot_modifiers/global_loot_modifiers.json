@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "entries": [
+    "dmzsteel:house_desert",
+    "dmzsteel:house_plains",
+    "dmzsteel:house_savanna",
+    "dmzsteel:house_snowy",
+    "dmzsteel:house_taiga"
+  ]
+}

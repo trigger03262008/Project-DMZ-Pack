@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "tfmg:steel_ingot"
+    },
+    "title": {
+      "text": "初めての鋼鉄"
+    },
+    "description": {
+      "text": "tfmg:steel_ingot を入手する"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tfmg:steel_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "dmzsteel:cast"
+}

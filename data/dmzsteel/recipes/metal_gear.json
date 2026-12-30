@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "dmzloot:bolt"
+    }
+  },
+  "result": {
+    "item": "dmzloot:metal_gear"
+  }
+}

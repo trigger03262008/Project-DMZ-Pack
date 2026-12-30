@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "tfmg:cast_iron_pipe"
+    },
+    {
+      "item": "tfmg:cast_iron_ingot"
+    },
+    {
+      "item": "create:shaft"
+    },
+    {
+      "item": "create:propeller"
+    },
+    {
+      "item": "create:cogwheel"
+    }
+  ],
+  "result": {
+    "item": "tfmg:air_intake"
+  }
+}

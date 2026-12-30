@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CBC",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "item": "dmzloot:scrap_copper"
+    },
+    "B": {
+      "item": "tfmg:fireproof_bricks"
+    }
+  },
+  "result": {
+    "item": "create:empty_blaze_burner"
+  }
+}
